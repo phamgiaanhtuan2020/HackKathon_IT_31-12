@@ -36,3 +36,4 @@
 Nếu số đo khác yêu cầu ở Mục 4.7, ghi chỗ sai và nguyên nhân:
 
 Số đo không khác yêu cầu: hàng đầu chỉ có 1 thẻ vì thẻ .card.featured luôn rộng hết hàng. Các thẻ còn lại xếp 1 thẻ mỗi hàng ở 390px, 2 thẻ ở 768px và 3 thẻ ở 1280px.
+https://claude.ai/share/d00fb0fb-f271-4694-bde4-526eb1eae522
